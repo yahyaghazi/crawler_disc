@@ -1,0 +1,171 @@
+# .crawlerignore personnalisé pour C:\Users\yahya\
+# Exclut les répertoires et fichiers non pertinents pour la recherche
+
+# === RÉPERTOIRES SYSTÈME ET CACHES ===
+.cache/
+.android/
+.aws/
+.azure/
+.cargo/
+.conda/
+.deepface/
+.docker/
+.dotnet/
+.gradle/
+.keras/
+.matplotlib/
+.rustup/
+.ssh/
+.streamlit/
+.supermaven/
+.templateengine/
+.VirtualBox/
+.vscode/
+
+# === RÉPERTOIRES D'APPLICATIONS ===
+.Albion Online Launcher/
+.anaconda/
+.arduinoIDE/
+.chatgpt/
+.claude/
+.codegpt/
+.continue/
+.continuum/
+.crossnote/
+.cursor/
+.EasyOCR/
+.InstallAnywhere/
+.ipynb_checkpoints/
+.ipython/
+.jupyter/
+.mcreator/
+.mputils/
+.n8n/
+.ollama/
+.openjfx/
+.QtWebEngineProcess/
+.spyder-py3/
+
+# === RÉPERTOIRES SYSTÈME WINDOWS ===
+AppData/
+.config/
+Contacts/
+Favorites/
+Links/
+"Saved Games"/
+Searches/
+OneDrive/
+
+# === GROS FICHIERS MEDIA/BINAIRES ===
+Videos/
+Music/
+Pictures/
+Downloads/
+*.mp4
+*.mp3
+*.wav
+*.avi
+*.mkv
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.exe
+*.msi
+*.dmg
+*.iso
+
+# === ENVIRONNEMENTS DE DÉVELOPPEMENT ===
+node_modules/
+__pycache__/
+.git/
+.svn/
+.env/
+.venv/
+venv/
+env/
+target/
+build/
+dist/
+MCreatorWorkspaces/
+"VirtualBox VMs"/
+
+# === FICHIERS TEMPORAIRES ET LOGS ===
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
+*.pyc
+*.pyo
+*.class
+
+# === FICHIERS SYSTÈME ===
+Thumbs.db
+.DS_Store
+desktop.ini
+.bash_history
+.lesshst
+.viminfo
+.webui_secret_key
+.gitconfig
+.condarc
+
+# === PROJETS SPÉCIFIQUES QUI SEMBLENT ÊTRE DES TESTS ===
+curseforge/
+ansel/
+Apple/
+go/
+j3/
+j4/
+j5/
+Jedi/
+MachineL/
+malicieu/
+Moby_Craft/
+shark/
+source/
+Tracing/
+
+# === GARDER CES RÉPERTOIRES IMPORTANTS ===
+# Documents/ - Important à indexer
+# DevOps/ - Probablement important
+# python/ - Code important
+# AI_Assistant_Files/ - Important
+# Projet_Mama/ - Important
+# ML/ - Important
+# NoSQL/ - Important
+# finance_stock_app/ - Important
+# Gestion_argent/ - Important
+
+# === NÉGATIONS (forcer l'indexation de fichiers importants) ===
+!Documents/**/*.docx
+!Documents/**/*.pdf
+!Documents/**/*.xlsx
+!*.py
+!README.md
+!requirements.txt
+!config.yaml
+!*.sql
+
+# === PATTERNS AVANCÉS ===
+# Ignorer les fichiers de sauvegarde
+*backup*
+*bak*
+*backup/
+
+# Ignorer les gros fichiers Excel temporaires
+~$*.xlsx
+~$*.docx
+
+# Ignorer les fichiers de cache Python
+**/__pycache__/**
+**/*.pyc

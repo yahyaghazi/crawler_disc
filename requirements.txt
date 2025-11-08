@@ -1,0 +1,63 @@
+# Requirements pour le File Crawler avec interface Streamlit
+# Installation : pip install -r requirements.txt
+
+# === CORE DEPENDENCIES ===
+# Configuration et logs
+PyYAML>=6.0
+watchdog>=3.0.0
+
+# === EXTRACTION DE CONTENU ===
+# Détection de type de fichier
+python-magic>=0.4.27
+
+# Documents Office
+python-docx>=0.8.11
+openpyxl>=3.1.0
+
+# PDF
+PyPDF2>=3.0.0
+
+# AutoCAD DWG/DXF
+ezdxf>=1.0.0
+
+# === INTERFACE STREAMLIT ===
+streamlit>=1.28.0
+pandas>=2.0.0
+plotly>=5.15.0
+
+# === BASE DE DONNÉES ===
+# SQLite est inclus avec Python, pas besoin d'installation
+
+# === OPTIONNEL MAIS RECOMMANDÉ ===
+# Amélioration des performances
+psutil>=5.9.0
+
+# Gestion avancée des encodages
+chardet>=5.0.0
+
+# Pillow pour traitement d'images (si ajout OCR futur)
+# Pillow>=10.0.0
+# pytesseract>=0.3.10
+
+# === DÉVELOPPEMENT (optionnel) ===
+# Tests
+# pytest>=7.4.0
+# pytest-cov>=4.1.0
+
+# Code quality
+# black>=23.0.0
+# flake8>=6.0.0
+
+# === NOTES D'INSTALLATION ===
+# 
+# Windows :
+# - python-magic nécessite parfois : pip install python-magic-bin
+# 
+# macOS :
+# - Installer libmagic : brew install libmagic
+# 
+# Linux (Ubuntu/Debian) :
+# - sudo apt-get install libmagic1
+# 
+# Si problèmes avec python-magic, alternative :
+# - Remplacer par mimetypes (déjà dans Python, moins précis)

@@ -1,0 +1,22 @@
+database: file_index.db
+watch_directories:
+  - C:\Users\yahya\Downloads
+extensions:
+  - .docx
+  - .doc
+  - .xlsx
+  - .xls
+  - .pdf
+  - .dwg
+  - .dxf
+  - .txt
+  - .py
+ignore_patterns:
+  - .*
+  - ~*
+  - __pycache__
+  - '*.tmp'
+max_file_size: 104857600
+scan_interval: 3600
+crawlerignore_file: .crawlerignore
+respect_gitignore: true
